@@ -1,0 +1,1 @@
+"""AI-powered clinic phone assistant."""
